@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard - Inventario</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <img class="logo-left" src="logo.png" alt="Logo" />
+    <div>
+      <div><strong>Dashboard</strong></div>
+      <div class="badge" id="roleBadge">Rol: -</div>
+    </div>
+    <div style="margin-left:auto;">
+      <button class="btn" id="btnLogout" type="button">Salir</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <div id="info" class="badge">Cargando...</div>
+    <div class="list" id="modules"></div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

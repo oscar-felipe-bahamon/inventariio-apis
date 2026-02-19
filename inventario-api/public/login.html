@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login - Inventario</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="card">
+    <div class="logo-center">
+      <img class="logo" src="logo.png" alt="Logo" />
+    </div>
+
+    <h1>Ingreso al Sistema de Inventario</h1>
+
+    <div class="role-row">
+      <button id="btnAdmin" class="btn" type="button">Administrativo</button>
+      <button id="btnColab" class="btn" type="button">Colaborador</button>
+    </div>
+
+    <div class="row">
+      <label>Email</label>
+      <input id="email" type="email" value="oscarbahamon@gmail.com" />
+    </div>
+
+    <div class="row">
+      <label>Contraseña</label>
+      <input id="password" type="password" value="123456" />
+    </div>
+
+    <button id="btnLogin" class="btn primary" type="button">Iniciar sesión</button>
+    <div id="error" class="error"></div>
+
+    <div class="small">Tip: si esto fuera producción, el rol no se “elige”, se “merece”.</div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>

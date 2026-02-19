@@ -1,0 +1,60 @@
+:root { font-family: system-ui, Arial, sans-serif; }
+body { margin: 0; background: #0b1220; color: #e9eefc; }
+
+.card {
+  width: min(420px, 92vw);
+  margin: 8vh auto;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+}
+
+.logo-center { display: grid; place-items: center; margin-bottom: 12px; }
+.logo {
+  width: 92px; height: 92px; object-fit: cover;
+  border-radius: 20px; /* semi redondo */
+  border: 1px solid rgba(255,255,255,0.18);
+  background: rgba(255,255,255,0.06);
+}
+
+h1 { font-size: 18px; margin: 10px 0 18px; text-align: center; }
+
+.row { display: grid; gap: 10px; margin: 10px 0; }
+label { font-size: 12px; opacity: 0.9; }
+input {
+  padding: 11px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(0,0,0,0.18);
+  color: #e9eefc;
+  outline: none;
+}
+
+.role-row { display: flex; gap: 10px; justify-content: center; margin: 12px 0; flex-wrap: wrap; }
+.btn {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(255,255,255,0.08);
+  color: #e9eefc;
+  cursor: pointer;
+}
+.btn.active { border-color: rgba(255,255,255,0.55); background: rgba(255,255,255,0.14); }
+.btn.primary { width: 100%; margin-top: 8px; }
+
+.small { font-size: 12px; opacity: 0.85; text-align: center; margin-top: 10px; }
+.error { color: #ffb4b4; font-size: 12px; margin-top: 8px; min-height: 18px; }
+
+.topbar {
+  display: flex; align-items: center; gap: 12px;
+  padding: 14px 18px;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.05);
+}
+.logo-left { width: 46px; height: 46px; border-radius: 14px; object-fit: cover; }
+.container { padding: 18px; }
+.badge { display: inline-block; padding: 6px 10px; border-radius: 999px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.14); }
+.list { margin-top: 14px; display: grid; gap: 10px; }
+.item { padding: 12px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.12); background: rgba(255,255,255,0.06); }
